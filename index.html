@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="card">
+      <h1 class="title">Weather App</h1>
+
+      <div class="search-row">
+        <input
+          id="city-input"
+          type="text"
+          placeholder="Enter city name"
+          autocomplete="off"
+        />
+        <button id="search-btn">Search</button>
+      </div>
+
+      <p id="loading" class="loading" hidden>Loading...</p>
+      <p id="error" class="error hidden"></p>
+
+      <div id="weather-result" class="weather-result">
+        <!-- JS will inject weather data here -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
